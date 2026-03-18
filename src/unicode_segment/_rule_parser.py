@@ -30,7 +30,7 @@ skip_rule_matcher = regex.compile(r"\bX\b|\*")
 brackets_matcher = regex.compile(r"[\[\]]")
 
 
-type Rule = tuple[bool, str, tuple[str, str]]
+Rule = tuple[bool, str, tuple[str, str]]
 
 
 class Token:
